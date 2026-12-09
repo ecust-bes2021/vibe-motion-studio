@@ -149,15 +149,26 @@ activemq-data/
 # SageMath parsed files
 *.sage.py
 
-# Environments
+# Environments & Secrets (never commit real API keys; keep .env.example templates)
 .env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
 .envrc
 .venv
+.venv/
+**/.venv/
 env/
 venv/
 ENV/
 env.bak/
 venv.bak/
+
+# TTS generated outputs
+tts_outputs/
+**/tts_outputs/
 
 # Conda environments
 conda-meta/
