@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local upstream SHA-1 sync cache & macOS
+.upstream-cache/
+.DS_Store

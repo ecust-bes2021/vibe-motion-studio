@@ -1,0 +1,24 @@
+Sound Skills 完整版｜先读我
+
+本包包含 3 个 skill：
+1. sfx-sources：检索与下载音效素材。
+2. procedural-audio：用 Python 和可选本地插件生成音乐、音效。
+3. audio-mixing：使用 FFmpeg 混音、均衡、动态处理和响度控制。
+
+安装（Claude 项目）
+解压后，把 sfx-sources、procedural-audio、audio-mixing 三个文件夹复制到你项目的 .claude/skills/ 中。
+例如：你的项目/.claude/skills/procedural-audio/SKILL.md。
+请保留各文件夹内 scripts、references、assets 等内容。
+
+你可以把本包和这份说明交给自己的 AI，要求它先读取 README.md、各 skill 的 SKILL.md，以及 procedural-audio/references/setup.md，再根据当前电脑配置环境。
+
+环境与资源
+音效检索需要 Python 和网络；程序化音频的 Python 依赖见 requirements.txt，安装步骤见 references/setup.md。
+混音需要 FFmpeg 和 ffprobe。
+Surge XT、sfizz 等插件与 VSCO 2 CE、VCSL 等大型音源不在本包内，请按 setup.md 的官方链接按需下载，并配置自己的路径。
+这是一套 skill 和配套脚本，不是解压后即可直接发声的音源包。首次使用需要安装依赖；不同系统和插件版本需要按说明检查。
+
+版本：2026-11-15 打包；仓库最近更新：2026-11-11。
+来源：https://github.com/sxhzju/sound
+固定版本 commit：11f673bfda422b27a4d467e38f72fc72d24724e8
+原仓库内容保留，仅新增本说明。未捆绑第三方插件或大型音源。
